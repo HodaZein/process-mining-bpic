@@ -13,10 +13,10 @@ def load_sample() -> pd.DataFrame:
     df = pd.read_csv(SAMPLE)
     df = df.rename(
         columns={
-            "case_id": "case:concept:name",
-            "activity": "concept:name",
-            "timestamp": "time:timestamp",
-            "resource": "org:resource",
+            "case_id": "case_id",
+            "activity": "activity",
+            "timestamp": "timestamp",
+            "resource": "resource",
         }
     )
     df["time:timestamp"] = pd.to_datetime(df["time:timestamp"])

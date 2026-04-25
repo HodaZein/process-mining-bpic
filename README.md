@@ -4,6 +4,8 @@ revisiting process mining a bit, mostly because my bachelor thesis was on predic
 
 uses pm4py on a small synthetic event log (purchase-to-pay style). also a placeholder for plugging in a real BPI Challenge XES log if you have one - see `data/README.md`.
 
+**live eda report:** https://hodazein.github.io/process-mining-bpic/ (pandas-only quick look at the log, no pm4py needed to view it)
+
 ## what's in the notebook
 - read event log, format for pm4py
 - variants - distinct paths, top 5
